@@ -1,0 +1,7 @@
+{
+  "Lua.workspace.library": [
+    "c:/Users/chris/.vscode/extensions/toanpv1.pika-studio-0.28.1/library"
+  ],
+  "Lua.runtime.version": "Lua 5.5",
+  "Lua.workspace.checkThirdParty": false
+}
